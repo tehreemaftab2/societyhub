@@ -1,0 +1,32 @@
+:root {
+  --sh-orange: #E8490F;
+  --sh-orange-hover: #FF6A2B;
+}
+
+.text-orange { color: var(--sh-orange) !important; }
+.btn-orange {
+  background-color: var(--sh-orange);
+  border-color: var(--sh-orange);
+  color: #ffffff;
+  font-weight: 600;
+}
+.btn-orange:hover {
+  background-color: var(--sh-orange-hover);
+  border-color: var(--sh-orange-hover);
+  color: #ffffff;
+}
+
+.sh-hero {
+  min-height: 75vh;
+  background: linear-gradient(90deg, rgba(17,17,17,0.92), rgba(17,17,17,0.65)),
+              url('/static/images/hero_society_skyline.jpg') center/cover no-repeat;
+}
+
+.sh-sidebar {
+  width: 260px;
+  min-height: 100vh;
+}
+
+.sh-card {
+  border-radius: 12px;
+}

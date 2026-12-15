@@ -1,0 +1,6 @@
+{
+  "name": "SocietyHub — Smart Residential Society Management System",
+  "description": "Full-stack residential society management platform with role-based dashboards, visitor control, billing, POS collection, receipts, maintenance, facilities, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

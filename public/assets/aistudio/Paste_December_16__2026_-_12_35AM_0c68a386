@@ -1,0 +1,1153 @@
+# SOCIETYHUB — COMPLETE FULL-STACK WEB APPLICATION
+## Master Development Prompt — Frontend + Backend + Database + UI/UX + Testing + ZIP Delivery
+
+### PROJECT OVERVIEW
+
+We are developing a complete, professional, full-stack web application named:
+
+**SocietyHub — Smart Residential Society Management System**
+
+**Tagline:** Smarter Society. Better Living.
+
+**Hero Heading:** Manage Your Society Smarter, Together.
+
+This is a complete academic web development project. It must be developed as a fully functional website with a professional public landing page, secure authentication, five role-based dashboards, integrated management modules, FastAPI backend, MySQL database, REST APIs, reports, analytics, testing, and complete project documentation.
+
+Do not develop an Android application or mobile application. Develop a responsive web application.
+
+The final deliverable must be a complete, working, downloadable project ZIP.
+
+---
+
+# 1. DESIGN REFERENCES AND VISUAL DIRECTION
+
+Use the two uploaded reference images as the primary visual inspiration.
+
+**Reference Image 1 — Dashboard Design**
+
+Follow its overall dashboard design direction:
+- Premium dark dashboard appearance.
+- Black and charcoal backgrounds.
+- Left-side navigation sidebar.
+- Orange highlights and action buttons.
+- Top navigation with search, notifications and user profile.
+- Modern statistic cards.
+- Charts and graphical analytics.
+- Professional data tables.
+- Recent activities and information panels.
+- Clean spacing and professional typography.
+
+**Reference Image 2 — Public Landing Page**
+
+Use its overall landing page direction:
+- Premium residential society hero section.
+- Professional navigation bar.
+- Large residential/property background image.
+- Strong heading and subtitle.
+- Orange call-to-action buttons.
+- White feature highlights section.
+- About section.
+- Statistics section.
+- Dark feature presentation section.
+- Professional footer.
+
+Do not copy the reference images exactly. Create an original, polished SocietyHub design inspired by them.
+
+### Brand Colors
+
+- Primary Orange: #E8490F
+- Secondary Orange: #FF6A2B
+- Black: #111111
+- Dark Background: #151515
+- White: #FFFFFF
+- Light Background: #F7F7F7
+- Supporting grey tones for borders, text and surfaces.
+
+Use orange consistently for important actions, active navigation, highlights and visual accents.
+
+### Design Quality
+
+The website must look like a real commercial SaaS management platform, not a basic student CRUD project.
+
+Implement:
+- Professional typography.
+- Consistent spacing and alignment.
+- Modern cards and tables.
+- Attractive icons.
+- High-quality relevant images.
+- Clear visual hierarchy.
+- Responsive layouts.
+- Proper empty states.
+- Loading states.
+- Error states.
+- Success states.
+- Confirmation dialogs.
+- Toast notifications.
+- Accessible text contrast.
+- Consistent buttons, forms and dropdowns.
+
+Use relevant royalty-free images or suitable local assets. Do not leave broken image links.
+
+---
+
+# 2. COMPLETE UI/UX AND ANIMATIONS
+
+Create a premium user experience throughout the entire website.
+
+Implement smooth and professional animations:
+
+1. Smooth page transitions.
+2. Sidebar open and close animations.
+3. Dropdown opening and closing transitions.
+4. Button hover and click animations.
+5. Card hover effects.
+6. Scroll reveal animations.
+7. Modal and dialog transitions.
+8. Loading skeleton animations.
+9. Animated dashboard counters.
+10. Chart loading animations.
+11. Smooth light/dark theme transitions.
+12. Form focus and validation animations.
+13. Toast notification transitions.
+14. Smooth navigation interactions.
+15. Subtle background and hero animations.
+16. Table row hover effects.
+17. Smooth tab switching.
+18. Animated progress indicators.
+19. Responsive mobile menu transitions.
+20. Smooth expand/collapse interactions.
+
+Animations must remain lightweight and professional. Avoid excessive effects that reduce usability or performance. Respect the user's reduced-motion accessibility preference.
+
+### Light Mode and Dark Mode
+
+Implement fully working Light Mode and Dark Mode.
+
+Requirements:
+- Theme toggle in the application.
+- Persistent user theme preference.
+- Proper background and text colors in both themes.
+- Charts must adapt to the selected theme.
+- Forms, tables, modals and cards must also adapt.
+- No unreadable text or low-contrast elements.
+- Smooth theme switching.
+
+---
+
+# 3. PUBLIC LANDING WEBSITE
+
+Create a complete public landing page for SocietyHub.
+
+### Navbar
+
+Include:
+- SocietyHub logo.
+- Home.
+- About.
+- Features.
+- Services.
+- Contact.
+- Login button.
+- Get Started button.
+
+### Hero Section
+
+Use a high-quality residential society image.
+
+Heading:
+**Manage Your Society Smarter, Together.**
+
+Subtitle:
+A modern digital platform that simplifies residential society management, improves security, automates operations and connects residents with management.
+
+Buttons:
+- Get Started.
+- Explore Features.
+
+### Feature Highlights
+
+Show professional feature cards for:
+- Smart Visitor Management.
+- Property Management.
+- Resident Management.
+- Online Billing and Payments.
+- Complaint Management.
+- Security Management.
+
+### About Section
+
+Explain the purpose of SocietyHub and how it improves residential community operations.
+
+### Statistics Section
+
+Display suitable project statistics and clearly distinguish demonstration figures from live operational data.
+
+### Main Features Section
+
+Create attractive feature sections with icons, descriptions and relevant visuals.
+
+### Contact Section
+
+Include a functional contact form with backend validation and database integration where appropriate.
+
+### Footer
+
+Include:
+- Logo and description.
+- Navigation links.
+- Services.
+- Contact details.
+- Copyright information.
+
+The landing page must be fully responsive.
+
+---
+
+# 4. AUTHENTICATION AND ROLE-BASED ACCESS
+
+Implement secure authentication using:
+- FastAPI.
+- JWT authentication.
+- Password hashing with bcrypt.
+- Login.
+- Logout/token invalidation strategy.
+- Registration and invitation workflows.
+- Password validation.
+- Protected routes.
+- Role-based authorization.
+- Society-level data isolation.
+
+### Five User Roles
+
+1. Super Admin.
+2. Society Admin.
+3. Resident.
+4. Security Guard.
+5. Staff.
+
+Each role must have its own dashboard and authorized navigation.
+
+Important security rules:
+- Public registration must never allow users to select privileged roles.
+- Super Admin creates and manages Society Admin accounts.
+- Society Admin creates or invites Residents, Security Guards and Staff.
+- Users must only access records permitted by their role and society.
+- Backend authorization must enforce all permissions.
+- Hiding a frontend button is not sufficient authorization.
+- Unauthorized requests must return proper HTTP status codes.
+
+---
+
+# 5. SUPER ADMIN DASHBOARD
+
+Create a premium dashboard with a sidebar containing:
+
+1. Overview
+2. Societies
+3. Users
+4. Roles & Permissions
+5. Analytics
+6. Audit Logs
+7. Settings
+
+### Dashboard Statistics
+
+- Total Societies.
+- Total Users.
+- Total Properties.
+- Active Accounts.
+
+### Dashboard Content
+
+- Society growth chart.
+- User registration chart.
+- Society distribution.
+- Recent activities.
+- Recently registered societies.
+- User activity.
+- System notifications.
+
+### Functional Features
+
+Super Admin must be able to:
+- Create societies.
+- Edit society details.
+- Activate or deactivate societies.
+- Manage Society Admin accounts.
+- View registered users.
+- Assign roles and permissions.
+- Monitor society-level analytics.
+- View audit logs.
+- Manage global settings.
+
+All dashboard metrics must come from actual database queries.
+
+---
+
+# 6. SOCIETY ADMIN DASHBOARD
+
+Create a comprehensive dashboard with the following sidebar:
+
+1. Overview
+2. Residents
+3. Properties
+4. Visitors
+5. Complaints
+6. Maintenance
+7. Billing & Invoices
+8. POS Collection
+9. Payments
+10. Receipts
+11. Staff
+12. Facilities
+13. Parking
+14. Expenses
+15. Notices
+16. Analytics & Reports
+17. Notifications
+18. Audit Logs
+19. SOP Workflows
+20. Settings
+
+### Dashboard Statistics
+
+- Total Residents.
+- Total Properties.
+- Today's Visitors.
+- Pending Complaints.
+- Outstanding Dues.
+- Monthly Collections.
+
+### Dashboard Content
+
+- Monthly collection chart.
+- Visitor activity chart.
+- Complaint distribution.
+- Recent payments.
+- Maintenance overview.
+- Recent activities.
+- Pending approvals.
+- Notifications.
+
+Implement all sidebar pages as working modules.
+
+---
+
+# 7. RESIDENT DASHBOARD
+
+Sidebar:
+
+1. Overview
+2. My Property
+3. Family Members
+4. My Visitors
+5. Complaints
+6. Maintenance Requests
+7. My Invoices
+8. Payment History
+9. Receipts
+10. Facility Bookings
+11. My Vehicles
+12. Notices
+13. Notifications
+14. Profile
+
+Residents must be able to:
+- View their property details.
+- Manage family information where permitted.
+- Register expected visitors.
+- View visitor history.
+- Submit complaints.
+- Submit maintenance requests.
+- Track request status.
+- View invoices.
+- View outstanding dues.
+- View payment history.
+- Download receipts.
+- Book facilities.
+- Manage vehicle information.
+- View notices.
+- Manage profile information.
+
+Residents must never access another resident's private records.
+
+---
+
+# 8. SECURITY GUARD DASHBOARD
+
+Sidebar:
+
+1. Overview
+2. Expected Visitors
+3. Visitor Entry
+4. Visitor Exit
+5. Visitor History
+6. Security Incidents
+7. My Shifts
+8. Notifications
+9. Profile
+
+Features:
+- View expected visitors.
+- Search visitor registrations.
+- Verify visitor codes or QR codes.
+- Record visitor entry.
+- Record visitor exit.
+- View visitor history.
+- Report security incidents.
+- View assigned shifts.
+- Manage profile.
+
+Record the guard responsible for visitor entry and exit.
+
+---
+
+# 9. STAFF DASHBOARD
+
+Sidebar:
+
+1. Overview
+2. My Tasks
+3. Maintenance Assignments
+4. Task History
+5. Attendance
+6. Notifications
+7. Profile
+
+Features:
+- View assigned tasks.
+- View task details.
+- Update task progress.
+- Mark tasks as completed.
+- Add completion notes.
+- View maintenance assignments.
+- Record attendance.
+- View work history.
+- Receive notifications.
+
+Staff must only access their authorized assignments and records.
+
+---
+
+# 10. EXACTLY 40 DATABASE TABLES
+
+Create exactly these 40 application database tables. Do not add extra application tables.
+
+1. users
+2. roles
+3. permissions
+4. user_roles
+5. role_permissions
+6. societies
+7. blocks
+8. streets
+9. properties
+10. property_ownerships
+11. resident_profiles
+12. family_members
+13. vehicles
+14. parking_slots
+15. parking_allocations
+16. visitor_pre_registrations
+17. visitor_entries
+18. security_shifts
+19. security_incidents
+20. complaint_categories
+21. complaints
+22. maintenance_categories
+23. maintenance_requests
+24. maintenance_assignments
+25. billing_categories
+26. invoices
+27. invoice_items
+28. payments
+29. payment_receipts
+30. pos_transactions
+31. notices
+32. staff_profiles
+33. staff_attendance
+34. facilities
+35. facility_bookings
+36. society_expenses
+37. audit_logs
+38. sop_workflows
+39. workflow_steps
+40. notifications
+
+### Database Requirements
+
+Use:
+- MySQL 8.
+- SQLAlchemy 2.x ORM.
+- Alembic migrations.
+- Proper primary keys.
+- Foreign key relationships.
+- Unique constraints.
+- Required indexes.
+- Appropriate data types.
+- Created and updated timestamps.
+- Referential integrity.
+- Database transactions.
+- Validation.
+- Proper relationship loading.
+
+Use MySQL only. Do not use SQLite as a fallback.
+
+Do not automatically drop, reset, delete or recreate the database.
+
+Migrations must preserve existing records.
+
+The exact 40-table restriction applies to application tables. Alembic's own migration metadata and MySQL system tables are not additional application tables.
+
+---
+
+# 11. COMPLETE MANAGEMENT MODULES
+
+Every module must include its frontend, backend API, database integration, validation, permissions and actual working functionality.
+
+### Module 1: Society Management
+
+- Create societies.
+- Edit society details.
+- Manage society status.
+- Assign Society Admins.
+- View society details.
+- Separate data for each society.
+
+### Module 2: Property Management
+
+- Manage blocks.
+- Manage streets.
+- Register properties.
+- Assign property numbers.
+- Manage ownership.
+- Track property status.
+- Search and filter properties.
+
+### Module 3: Resident and Family Management
+
+- Create resident profiles.
+- Manage contact information.
+- Associate residents with properties.
+- Manage family members.
+- Verify resident information.
+- Maintain resident history.
+
+### Module 4: Visitor Management
+
+- Pre-register visitors.
+- Resident approval.
+- Visitor code or QR verification.
+- Visitor entry.
+- Visitor exit.
+- Visitor history.
+- Record responsible security guard.
+
+### Module 5: Security Management
+
+- Manage security shifts.
+- Record incidents.
+- View security history.
+- Assign guards.
+- Track shift information.
+
+### Module 6: Complaint Management
+
+- Submit complaints.
+- Manage categories.
+- Set priority.
+- Assign complaints.
+- Update status.
+- Add responses.
+- Track resolution.
+- Maintain complaint history.
+
+### Module 7: Maintenance Management
+
+- Submit maintenance requests.
+- Manage categories.
+- Assign staff.
+- Schedule work.
+- Set priority.
+- Update progress.
+- Complete requests.
+- Maintain assignment history.
+
+### Module 8: Billing and Invoice Management
+
+- Monthly maintenance charges.
+- Utility charges.
+- Additional charges.
+- Billing categories.
+- Invoice generation.
+- Unique invoice numbers.
+- Invoice items.
+- Due dates.
+- Paid, unpaid and partially paid statuses.
+- Outstanding balance.
+- Late payment handling.
+- Invoice history.
+- PDF invoice generation.
+
+### Module 9: POS Payment Collection
+
+Implement a real database-backed POS collection workflow.
+
+Features:
+- Search residents by name, resident ID or house number.
+- Display outstanding invoices.
+- Select one or multiple invoices.
+- Enter payment amount.
+- Select payment method.
+- Validate payment amount.
+- Record payment.
+- Update invoice balances.
+- Prevent duplicate payment processing.
+- Show confirmation after successful payment.
+
+Support:
+- Cash.
+- Manually verified bank transfer.
+
+Do not claim that a real online payment gateway is integrated unless one is actually configured and tested.
+
+### Module 10: Automatic Payment Receipts
+
+After successful payment:
+- Generate unique receipt number.
+- Link receipt to payment.
+- Include society details.
+- Include resident details.
+- Include invoice information.
+- Include payment amount.
+- Include payment method.
+- Include payment date.
+- Generate downloadable PDF.
+- Provide print functionality.
+- Maintain receipt history.
+
+### Module 11: Notices and Announcements
+
+- Create notices.
+- Edit notices.
+- Publish notices.
+- Set expiry dates.
+- Target audiences.
+- Display notices on dashboards.
+- Read/unread tracking.
+
+### Module 12: Staff Management
+
+- Create staff profiles.
+- Manage designations.
+- Manage contact details.
+- Assign tasks.
+- Track attendance.
+- Track work history.
+- Manage task statuses.
+
+### Module 13: Facilities and Booking
+
+- Create facilities.
+- Manage facility details.
+- Define availability.
+- Manage booking schedules.
+- Submit booking requests.
+- Approve or reject bookings.
+- Prevent overlapping bookings.
+- Maintain booking history.
+
+### Module 14: Parking and Vehicle Management
+
+- Register vehicles.
+- Manage parking slots.
+- Allocate parking slots.
+- Track availability.
+- Prevent conflicting allocations.
+- Maintain allocation history.
+
+### Module 15: Society Expenses
+
+- Record expenses.
+- Manage expense categories.
+- Record amount and date.
+- Store references and descriptions.
+- Generate monthly reports.
+- Generate yearly reports.
+
+### Module 16: Analytics and Reports
+
+Create real analytics using database queries.
+
+Include:
+- Total societies.
+- Total properties.
+- Total residents.
+- Visitor statistics.
+- Complaint statistics.
+- Maintenance statistics.
+- Total invoices.
+- Paid invoices.
+- Unpaid invoices.
+- Outstanding dues.
+- Payment collections.
+- Revenue.
+- Expenses.
+- Facility bookings.
+- Staff activity.
+
+Use Chart.js:
+- Line charts.
+- Bar charts.
+- Doughnut charts.
+
+Add:
+- Date filters.
+- Monthly filters.
+- Yearly filters.
+- PDF exports.
+- CSV exports.
+
+All analytics must reflect actual database records. Do not use hardcoded operational metrics.
+
+### Module 17: Notifications
+
+Generate database-backed notifications for:
+- Visitor approvals.
+- New complaints.
+- Maintenance assignments.
+- New invoices.
+- Successful payments.
+- Published notices.
+- Facility booking updates.
+- Other relevant events.
+
+Include:
+- Read/unread status.
+- Notification history.
+- Role-specific visibility.
+
+### Additional Module: Audit Logs
+
+Record:
+- User.
+- Role.
+- Action.
+- Affected record.
+- Timestamp.
+- Relevant activity details.
+
+### Additional Module: SOP Workflows
+
+Implement:
+- Workflow creation.
+- Workflow steps.
+- Step assignments.
+- Approval requirements.
+- Workflow progress.
+- Completion status.
+- Workflow history.
+
+---
+
+# 12. TECHNICAL STACK
+
+### Backend
+
+- Python 3.11+
+- FastAPI
+- SQLAlchemy 2.x
+- Pydantic V2
+- Alembic
+- JWT authentication
+- bcrypt password hashing
+- REST APIs
+- PyMySQL or an appropriate MySQL driver.
+
+### Database
+
+- MySQL 8 only.
+
+### Frontend
+
+- HTML5.
+- CSS3.
+- JavaScript.
+- Bootstrap 5.
+- Chart.js.
+- Font Awesome or Lucide icons.
+
+Use a clean separation between frontend and backend.
+
+### Suggested Project Architecture
+
+app/
+- main.py
+- core/
+- database/
+- models/
+- schemas/
+- routers/
+- services/
+- dependencies/
+- utils/
+
+alembic/
+tests/
+frontend/
+- templates/
+- static/
+  - css/
+  - js/
+  - images/
+
+Also include:
+- requirements.txt
+- .env.example
+- README.md
+- demo seed scripts
+- migration files
+- startup scripts.
+
+Use separate routers and services for different modules. Keep code maintainable and organized.
+
+---
+
+# 13. API DEVELOPMENT
+
+Create properly structured REST APIs for all modules.
+
+Requirements:
+- Correct HTTP methods.
+- Proper response schemas.
+- Input validation.
+- Pagination.
+- Search.
+- Filtering.
+- Sorting where appropriate.
+- Proper status codes.
+- Centralized exception handling.
+- Database transactions.
+- Authorization dependencies.
+- Society-level data isolation.
+- Swagger/OpenAPI documentation.
+
+Do not create frontend-only functionality without backend implementation.
+
+Every form submission must connect to a real API.
+
+Every API must perform its intended database operation.
+
+---
+
+# 14. SECURITY AND DATA INTEGRITY
+
+Implement:
+- Secure password hashing.
+- JWT validation.
+- Role-based authorization.
+- Society-level data isolation.
+- Input validation.
+- SQL injection protection through ORM usage.
+- Secure environment configuration.
+- File upload validation.
+- Proper error handling.
+- Transaction rollback on failures.
+- Duplicate payment prevention.
+- Facility booking conflict prevention.
+- Parking allocation conflict prevention.
+- Proper foreign key constraints.
+
+Never expose secret keys or database passwords in source code.
+
+Create a .env.example file containing the required configuration variables.
+
+Do not commit actual secrets.
+
+---
+
+# 15. PDF AND CSV FUNCTIONALITY
+
+Implement actual file generation for:
+- Invoices.
+- Payment receipts.
+- Analytics reports.
+- Expense reports.
+
+PDF files must contain real database information.
+
+CSV exports must contain actual filtered records.
+
+Add appropriate print and export functionality to relevant pages.
+
+Do not create fake download links or empty files.
+
+---
+
+# 16. DEMO DATA AND TEST ACCOUNTS
+
+Create a safe demo seed script.
+
+It should create sample data for all important modules:
+- Societies.
+- Users.
+- Properties.
+- Residents.
+- Family members.
+- Vehicles.
+- Visitors.
+- Complaints.
+- Maintenance requests.
+- Invoices.
+- Payments.
+- Receipts.
+- Facilities.
+- Bookings.
+- Staff.
+- Notices.
+- Notifications.
+- Expenses.
+- Workflows.
+
+Create demo accounts for all five roles:
+1. Super Admin.
+2. Society Admin.
+3. Resident.
+4. Security Guard.
+5. Staff.
+
+Provide their demo login credentials in README.md.
+
+Clearly label demo accounts and sample data.
+
+Do not overwrite or delete existing users when running the seed script. Make it safe to execute more than once.
+
+---
+
+# 17. TESTING
+
+Use:
+- Pytest.
+- FastAPI TestClient.
+
+Write tests for:
+- Authentication.
+- Login.
+- Role permissions.
+- Unauthorized access.
+- Society-level isolation.
+- Society creation.
+- Property management.
+- Resident management.
+- Visitor registration.
+- Visitor entry and exit.
+- Complaint submission.
+- Maintenance assignment.
+- Invoice generation.
+- POS payment.
+- Payment validation.
+- Duplicate payment prevention.
+- Receipt generation.
+- Facility booking.
+- Booking conflict prevention.
+- Notifications.
+- Audit logs.
+- Analytics endpoints.
+- Database relationships.
+
+Run the complete test suite and fix failures.
+
+Do not report tests as passed unless they were actually executed successfully.
+
+---
+
+# 18. BROWSER VERIFICATION
+
+Run the application and verify the actual website in a browser.
+
+Test these workflows:
+
+1. Open the public landing page.
+2. Verify navbar and navigation.
+3. Open the login page.
+4. Log in as Super Admin.
+5. Verify Super Admin dashboard.
+6. Create or manage a society.
+7. Log in as Society Admin.
+8. Create a resident.
+9. Assign a property.
+10. Register a visitor.
+11. Approve a visitor.
+12. Record visitor entry and exit.
+13. Submit a complaint.
+14. Assign a maintenance request.
+15. Generate an invoice.
+16. Collect a payment through POS.
+17. Generate a receipt.
+18. Book a facility.
+19. Publish a notice.
+20. View analytics.
+21. View audit logs.
+22. Test Resident dashboard.
+23. Test Security Guard dashboard.
+24. Test Staff dashboard.
+25. Verify permissions for all roles.
+26. Test Light Mode.
+27. Test Dark Mode.
+28. Test responsive layouts.
+29. Test forms, buttons, tables, filters and navigation.
+30. Verify that all major actions persist in MySQL.
+
+Fix any issues discovered during verification.
+
+---
+
+# 19. FINAL PROJECT QUALITY REQUIREMENTS
+
+The final website must be complete and integrated.
+
+Do not leave:
+- Empty dashboard pages.
+- Non-functional buttons.
+- Placeholder CRUD operations.
+- Fake success messages.
+- Hardcoded operational statistics.
+- Disconnected frontend pages.
+- Missing backend APIs.
+- Missing database relationships.
+- Broken navigation.
+- Broken images.
+- Empty charts pretending to show live data.
+- Fake PDF or CSV exports.
+- Unimplemented sidebar modules.
+
+Every button must perform its advertised action.
+
+Every module must have meaningful functionality.
+
+Use professional empty states when no records exist.
+
+Show proper loading, success and error feedback.
+
+Ensure all five dashboards are visually consistent while maintaining their role-specific functionality.
+
+---
+
+# 20. COMPLETE PROJECT ZIP DELIVERY — VERY IMPORTANT
+
+The final deliverable must be an actual complete project ZIP file named:
+
+**SocietyHub_Complete_Project.zip**
+
+The ZIP must contain the complete source code and required project files:
+
+- Complete frontend.
+- Complete FastAPI backend.
+- All 40 database models.
+- All API routers.
+- All schemas.
+- All services.
+- Database configuration.
+- Alembic migrations.
+- Complete CSS.
+- Complete JavaScript.
+- Images and other required assets.
+- PDF generation functionality.
+- CSV export functionality.
+- Tests.
+- requirements.txt.
+- .env.example.
+- README.md.
+- MySQL setup instructions.
+- Demo seed scripts.
+- Startup instructions.
+- Any other files necessary to run the project.
+
+Do not include:
+- Virtual environments.
+- node_modules.
+- __pycache__.
+- .pyc files.
+- Secret credentials.
+- Temporary files.
+- Unnecessary backups.
+
+### ZIP DELIVERY INSTRUCTIONS
+
+1. Generate the actual complete ZIP archive.
+2. Verify that the ZIP file exists.
+3. Verify that it is valid and non-empty.
+4. Verify that it contains the complete project source, not only a README or frontend.
+5. Verify that all important folders and files are included.
+6. Do not provide a fake download link.
+7. Do not merely print the ZIP filename.
+8. Do not claim that a ZIP is attached if it has not actually been generated and attached.
+
+**I want the actual ZIP file attached directly to the final Google AI Studio chat response so I can download it from the conversation. I do NOT want a ZIP download button inside the generated SocietyHub website.**
+
+Use the platform's actual file attachment/export capability to attach the generated ZIP to the conversation.
+
+If direct chat attachment is not supported by the current platform, clearly explain this limitation and provide the actual generated ZIP through the available file export/download mechanism. Do not falsely claim that chat attachment succeeded.
+
+---
+
+# 21. FINAL COMPLETION REPORT
+
+After completing the project, provide a clear final report containing:
+
+1. Project completion status.
+2. Implemented frontend pages.
+3. Implemented role-based dashboards.
+4. List of completed management modules.
+5. Confirmation of exactly 40 application database tables.
+6. Backend architecture.
+7. Number and organization of API endpoints.
+8. Authentication and authorization implementation.
+9. MySQL database setup.
+10. Migration status.
+11. Test execution results.
+12. Browser verification results.
+13. Any remaining limitations.
+14. Exact project startup commands.
+15. Required .env configuration.
+16. Demo account credentials.
+17. Actual ZIP delivery status.
+
+Do not mark an unfinished feature as completed.
+
+If something cannot be implemented or verified, clearly state it instead of pretending it works.
+
+---
+
+# 22. EXECUTION INSTRUCTIONS
+
+Build this as one complete, integrated full-stack web application.
+
+Work systematically:
+1. Establish the project structure.
+2. Build the public landing page.
+3. Build authentication and authorization.
+4. Implement the database models and migrations.
+5. Build all five dashboards.
+6. Implement every management module.
+7. Connect all frontend pages to backend APIs.
+8. Implement PDF and CSV generation.
+9. Implement demo data.
+10. Write and run tests.
+11. Run the website and verify it in a browser.
+12. Fix discovered errors.
+13. Generate and verify the complete ZIP.
+14. Deliver the actual ZIP using the platform's supported attachment/export capability.
+15. Provide the final completion report.
+
+Do not stop after creating a UI prototype.
+
+Do not stop after generating database models.
+
+Do not stop after creating a few APIs.
+
+Do not leave major modules for future implementation.
+
+The objective is a complete, professional, working SocietyHub website with a fully integrated frontend, FastAPI backend, MySQL database, all 40 application tables, five role-based dashboards, all specified management modules, premium UI/UX, animations, testing, documentation and a complete downloadable ZIP.
+
+**Prioritize actual working functionality, correct database integration, security, professional design and complete delivery.**

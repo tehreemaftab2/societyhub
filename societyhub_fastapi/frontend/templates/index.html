@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocietyHub — Smart Residential Society Management System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+  <link href="/static/css/societyhub.css" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg border-bottom sticky-top sh-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Society<span class="text-orange">Hub</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex gap-2 align-items-center">
+          <button id="themeToggle" class="btn btn-outline-secondary btn-sm" type="button"><i class="fa-solid fa-circle-half-stroke"></i></button>
+          <a href="/dashboard" class="btn btn-outline-light btn-sm">Login</a>
+          <a href="/dashboard" class="btn btn-orange btn-sm">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="sh-hero d-flex align-items-center">
+    <div class="container py-5">
+      <div class="col-lg-7">
+        <p class="text-uppercase small fw-bold text-orange">Smarter Society · Better Living</p>
+        <h1 class="display-4 fw-bold text-white mb-3">Manage Your Society <span class="text-orange">Smarter</span>, Together.</h1>
+        <p class="lead text-light opacity-75 mb-4">
+          A modern digital platform that simplifies residential society management, improves security, automates operations and connects residents with management.
+        </p>
+        <div class="d-flex gap-3">
+          <a href="/dashboard" class="btn btn-orange btn-lg">Get Started</a>
+          <a href="#features" class="btn btn-outline-light btn-lg">Explore Features</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="py-5 bg-body">
+    <div class="container py-4">
+      <h2 class="fw-bold mb-4">Platform Capabilities</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card h-100 p-4 sh-card"><h5>Smart Visitor Management</h5><p class="text-secondary small mb-0">Pre-register guests, verify QR/pass codes, and log gate entry/exit with guard accountability.</p></div></div>
+        <div class="col-md-4"><div class="card h-100 p-4 sh-card"><h5>Property &amp; Resident Registry</h5><p class="text-secondary small mb-0">Manage blocks, streets, ownerships, family members, vehicles, and parking slots.</p></div></div>
+        <div class="col-md-4"><div class="card h-100 p-4 sh-card"><h5>Billing, POS &amp; PDF Receipts</h5><p class="text-secondary small mb-0">Automated invoices, counter POS collection, duplicate prevention, and instant PDF receipts.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5 border-top">
+    <div class="container py-4">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <h2 class="fw-bold">Contact SocietyHub</h2>
+          <p class="text-secondary">Submit an inquiry directly to the Super Admin onboarding team.</p>
+        </div>
+        <div class="col-lg-7">
+          <form id="contactForm" class="card p-4 sh-card">
+            <div class="row g-3">
+              <div class="col-md-6"><input class="form-control" name="name" placeholder="Full Name" required /></div>
+              <div class="col-md-6"><input class="form-control" type="email" name="email" placeholder="Email Address" required /></div>
+              <div class="col-12"><textarea class="form-control" name="message" rows="3" placeholder="Message" required></textarea></div>
+              <div class="col-12"><button class="btn btn-orange" type="submit">Send Message</button></div>
+            </div>
+            <div id="contactAlert" class="mt-3 small"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 border-top text-center small text-secondary">
+    &copy; 2026 SocietyHub — Smart Residential Society Management System
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
